@@ -28,7 +28,7 @@ add_executable(example2 examples/example2.cpp)
 target_link_libraries(example1 print)
 enable_testing()
 add_executable(tests tests/tests.cpp)
-target_link_libraries(tests GTest::gtest_main print)
+target_link_libraries(tests print gtest_main gtest pthread)
 add_test(NAME PrintTest COMMAND tests)
 target_link_libraries(example2 print)
 
